@@ -1,16 +1,11 @@
 {
   "name": "dkautopecas",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Landing page DK Auto Peças — Porto Alegre/RS",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "capture:marketing": "node scripts/capture-marketing-screenshots.mjs"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "dependencies": {
-    "playwright-core": "^1.60.0"
+  "devDependencies": {
+    "puppeteer-core": "^24.36.1"
   }
 }
